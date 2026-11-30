@@ -3,28 +3,23 @@
   "tasks": {
     "build": {
       "dependsOn": ["^build"],
-      "env": [
-        "BETTER_AUTH_SECRET",
-        "BLOB_READ_WRITE_TOKEN",
-        "ENCRYPTION_KEY",
-        "GITHUB_CLIENT_SECRET",
-        "JWE_SECRET",
-        "KV_REST_API_READ_ONLY_TOKEN",
-        "KV_REST_API_TOKEN",
-        "KV_REST_API_URL",
-        "KV_URL",
-        "NEXT_PUBLIC_AUTH_PROVIDERS",
-        "NEXT_PUBLIC_GITHUB_CLIENT_ID",
-        "NEXT_PUBLIC_VERCEL_APP_CLIENT_ID",
-        "POSTGRES_URL",
-        "REDIS_URL",
-        "VERCEL_APP_CLIENT_SECRET"
-      ],
-      "outputs": ["dist/**"]
+      "outputs": [".next/**", "!.next/cache/**"]
     },
-    "dev": { "cache": false, "persistent": true },
-    "typecheck": { "dependsOn": ["^typecheck"], "outputs": [] },
-    "lint": { "dependsOn": ["^lint"], "outputs": [] },
-    "lint:fix": { "dependsOn": ["^lint:fix"], "outputs": [] }
+    "dev": {
+      "cache": false,
+      "persistent": true
+    },
+    "typecheck": {
+      "dependsOn": ["^typecheck"],
+      "outputs": []
+    },
+    "lint": {
+      "dependsOn": ["^lint"],
+      "outputs": []
+    },
+    "lint:fix": {
+      "dependsOn": ["^lint:fix"],
+      "outputs": []
+    }
   }
 }

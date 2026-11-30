@@ -5,7 +5,7 @@ on:
     branches: ["*"]
 
 jobs:
-  lint-and-typecheck:
+  lint-typecheck-build:
     runs-on: ubuntu-latest
 
     steps:
@@ -23,11 +23,6 @@ jobs:
       - name: Enable Corepack
         run: corepack enable
 
-      - name: Setup Bun
-        uses: oven-sh/setup-bun@v2
-        with:
-          bun-version: "1.2.14"
-
       - name: Install dependencies
         run: pnpm install --frozen-lockfile
 
@@ -37,8 +32,5 @@ jobs:
       - name: Typecheck
         run: pnpm typecheck
 
-      - name: Test
-        run: pnpm test:isolated
-
-      - name: DB Check
-        run: pnpm --dir apps/web db:check
+      - name: Build
+        run: pnpm build

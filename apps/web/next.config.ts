@@ -1,27 +1,19 @@
 import type { NextConfig } from "next";
-import { withBotId } from "botid/next/config";
-import { withWorkflow } from "workflow/next";
 
+// open-agents.dev is now a single static page. Every former route (sessions,
+// shared links, profiles, settings, API endpoints) redirects to it so existing
+// inbound links keep resolving.
 const nextConfig: NextConfig = {
-  images: {
-    remotePatterns: [
+  async redirects() {
+    return [
       {
-        protocol: "https",
-        hostname: "avatars.githubusercontent.com",
+        source:
+          "/:path((?!_next/|favicon\\.ico$|robots\\.txt$|sitemap\\.xml$|llms\\.txt$).+)",
+        destination: "/",
+        permanent: true,
       },
-      {
-        protocol: "https",
-        hostname: "vercel.com",
-      },
-      {
-        protocol: "https",
-        hostname: "*.vercel.com",
-      },
-    ],
-  },
-  experimental: {
-    optimizePackageImports: ["lucide-react"],
+    ];
   },
 };
 
-export default withWorkflow(withBotId(nextConfig));
+export default nextConfig;
