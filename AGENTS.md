@@ -1,6 +1,6 @@
 # AGENTS.md
 
-This repository serves the static retirement page at open-agents.dev. Open Agents has been retired in favor of [eve](https://github.com/vercel/eve); the page points visitors to eve templates.
+This repository serves the landing page at open-agents.dev. Open Agents continues as [eve](https://github.com/vercel/eve); the page points visitors to eve templates.
 
 ## Layout
 

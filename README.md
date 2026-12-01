@@ -1,12 +1,12 @@
-# Open Agents has been retired
+# Open Agents
 
-Open Agents was a Vercel Labs reference app for running background coding agents in the cloud. It is no longer maintained, and the hosted app at [open-agents.dev](https://open-agents.dev) has been shut down.
+Open Agents showed how to run background coding agents in the cloud on Vercel. That work continues in **[eve](https://github.com/vercel/eve)**, Vercel's open-source framework for durable, long-running agents.
 
-**Build your cloud coding agent with [eve](https://github.com/vercel/eve) instead.** eve is Vercel's open-source framework for durable, long-running agents.
+To build your own cloud coding agent, start with eve.
 
 ## Start here
 
-- **[eve Coding Agent](https://vercel.com/templates/eve/eve-coding-agent-template)**: a coding agent for Slack and GitHub that investigates bugs, reviews changes, edits code in Vercel Sandbox, and opens pull requests. This is the closest replacement for Open Agents.
+- **[eve Coding Agent](https://vercel.com/templates/eve/eve-coding-agent-template)**: a coding agent for Slack and GitHub that investigates bugs, reviews changes, edits code in Vercel Sandbox, and opens pull requests. The best place to start if you used Open Agents.
 - [eve Company Brain](https://vercel.com/templates/eve/eve-company-brain-template): a Slack knowledge assistant with cited answers, notes, and scheduled work.
 - [eve Software Factory](https://vercel.com/templates/eve/eve-software-factory): turns labeled GitHub issues into reviewed draft pull requests.
 - [All eve templates](https://vercel.com/templates/eve)
@@ -31,7 +31,7 @@ See [Get started with eve](https://eve.dev/docs/getting-started) and [eve on Ver
 
 ## This repository
 
-This repository now contains only the static page served at open-agents.dev (`apps/web`). The original Open Agents application is in the git history, but it is unmaintained and should not be deployed.
+This repository contains the site served at [open-agents.dev](https://open-agents.dev) (`apps/web`). The earlier Open Agents application code is available in the git history.
 
 ```bash
 pnpm install
