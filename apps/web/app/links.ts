@@ -5,15 +5,15 @@ export const LINKS = {
   companyBrain: "https://vercel.com/templates/eve/eve-company-brain-template",
   softwareFactory: "https://vercel.com/templates/eve/eve-software-factory",
   eveTemplates: "https://vercel.com/templates/eve",
+  eveHome: "https://eve.dev",
   eveGettingStarted: "https://eve.dev/docs/getting-started",
   eveOnVercel: "https://vercel.com/docs/frameworks/agents/eve",
   eveGitHub: "https://github.com/vercel/eve",
-  openAgentsGitHub: "https://github.com/vercel-labs/open-agents",
+  aiGateway: "https://vercel.com/ai-gateway",
+  sandbox: "https://vercel.com/sandbox",
+  workflow: "https://useworkflow.dev/",
+  vercel: "https://vercel.com",
 } as const;
 
-export const AGENT_PROMPT = `I want to build a coding agent with the eve framework, starting from the eve Coding Agent template: ${LINKS.codingAgent}
-
-Read the template's setup guide and follow it to deploy the agent to Vercel, configure its Slack and GitHub connectors, and set GITHUB_ORG.
-
-To find related guides, search the Vercel Knowledge Base with the Vercel CLI:
-npx vercel@latest kb search "eve"`;
+export const HUMAN_COMMAND = "npx eve@latest init my-agent";
+export const AGENT_COMMAND = "npx skills add vercel/eve";
