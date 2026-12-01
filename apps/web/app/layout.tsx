@@ -42,7 +42,7 @@ const faviconPath = isPreviewDeployment
   ? "/favicon-preview.svg"
   : "/favicon.ico";
 
-const title = "Open Agents is now eve";
+const title = "Open Agents";
 const description =
   "Build coding agents that run in the cloud with eve, Vercel's open-source framework for durable agents. Start with the eve Coding Agent template.";
 

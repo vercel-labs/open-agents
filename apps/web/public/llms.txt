@@ -1,4 +1,4 @@
-# Open Agents is now eve
+# Open Agents
 
 > Open Agents, Vercel Labs' reference app for cloud coding agents, has been retired. Build cloud coding agents with eve, Vercel's open-source framework for durable, long-running agents. Start with the eve Coding Agent template.
 

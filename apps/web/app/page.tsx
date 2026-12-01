@@ -4,9 +4,9 @@ import { LINKS } from "./links";
 const jsonLd = {
   "@context": "https://schema.org",
   "@type": "WebPage",
-  name: "Open Agents is now eve",
+  name: "Open Agents",
   description:
-    "Open Agents is now eve. Build cloud coding agents with eve, Vercel's open-source agent framework.",
+    "Build cloud coding agents with eve, Vercel's open-source agent framework.",
   about: {
     "@type": "SoftwareSourceCode",
     name: "eve",
