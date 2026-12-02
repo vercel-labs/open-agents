@@ -49,7 +49,7 @@ export function LandingPage() {
 
             <div
               ref={heroButtonsRef}
-              className="mt-6 flex items-center gap-2 sm:mt-8"
+              className="mt-6 flex flex-wrap items-center gap-2 sm:mt-8"
             >
               <DeployButton size="lg" />
               <GitHubLink>Open Source</GitHubLink>
