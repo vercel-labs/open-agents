@@ -1,12 +1,28 @@
-import { redirect } from "next/navigation";
-import { getServerSession } from "@/lib/session/get-server-session";
-import { HomePage } from "./home-page";
+import { LandingPage } from "@/components/landing/hero";
+import { LINKS } from "./links";
 
-export default async function Home() {
-  const session = await getServerSession();
-  if (session?.user) {
-    redirect("/sessions");
-  }
+const jsonLd = {
+  "@context": "https://schema.org",
+  "@type": "WebPage",
+  name: "Open Agents",
+  description:
+    "Build cloud coding agents with eve, Vercel's open-source agent framework.",
+  about: {
+    "@type": "SoftwareSourceCode",
+    name: "eve",
+    codeRepository: LINKS.eveGitHub,
+    programmingLanguage: "TypeScript",
+  },
+};
 
-  return <HomePage hasSessionCookie={false} lastRepo={null} />;
+export default function Home() {
+  return (
+    <>
+      <script
+        type="application/ld+json"
+        dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
+      />
+      <LandingPage />
+    </>
+  );
 }

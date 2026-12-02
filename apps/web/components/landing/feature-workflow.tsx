@@ -3,12 +3,12 @@
 import { useCallback, useEffect, useRef, useState } from "react";
 
 const steps = [
-  { label: "convert messages", ms: 700 },
+  { label: "receive mention", ms: 700 },
   { label: "run agent loop", ms: 1800 },
-  { label: "persist messages", ms: 500 },
-  { label: "record usage", ms: 400 },
-  { label: "refresh diff cache", ms: 600 },
-  { label: "auto-commit + push", ms: 800 },
+  { label: "call tools", ms: 600 },
+  { label: "wait for approval", ms: 900 },
+  { label: "persist session", ms: 500 },
+  { label: "open pull request", ms: 800 },
 ] as const;
 
 export function FeatureWorkflow() {

@@ -1,0 +1,20 @@
+# Open Agents
+
+> Open Agents was Vercel Labs' reference app for cloud coding agents. That work continues in eve, Vercel's open-source framework for durable, long-running agents. Start with the eve Coding Agent template.
+
+## Start here
+
+- [eve Coding Agent template](https://vercel.com/templates/eve/eve-coding-agent-template): A coding agent for Slack and GitHub that investigates bugs, reviews changes, edits code in Vercel Sandbox, and opens pull requests.
+- [Get started with eve](https://eve.dev/docs/getting-started): Create an agent with `npx eve@latest init my-agent` and deploy it with `/deploy`.
+- [eve on Vercel](https://vercel.com/docs/frameworks/agents/eve): Deploy eve agents with Vercel Functions, Vercel Workflows, and AI Gateway.
+
+## Other eve templates
+
+- [eve Company Brain](https://vercel.com/templates/eve/eve-company-brain-template): A Slack knowledge assistant with cited answers, notes, and scheduled work.
+- [eve Software Factory](https://vercel.com/templates/eve/eve-software-factory): Turns labeled GitHub issues into reviewed draft pull requests.
+- [All eve templates](https://vercel.com/templates/eve)
+
+## Source
+
+- [eve on GitHub](https://github.com/vercel/eve)
+- [Open Agents on GitHub](https://github.com/vercel-labs/open-agents): The original Open Agents reference app and this site.

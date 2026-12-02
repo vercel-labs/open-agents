@@ -1,7 +1,6 @@
 import { type ComponentProps } from "react";
+import { LINKS } from "@/app/links";
 import { Button } from "@/components/ui/button";
-
-const GITHUB_URL = "https://github.com/vercel-labs/open-agents";
 
 export function GitHubLink({
   children,
@@ -14,7 +13,7 @@ export function GitHubLink({
 }) {
   return (
     <Button variant={variant} size={size ?? (children ? "lg" : "icon")} asChild>
-      <a href={GITHUB_URL} target="_blank" rel="noopener noreferrer">
+      <a href={LINKS.eveGitHub} target="_blank" rel="noopener noreferrer">
         <GitHubIcon />
         {children}
       </a>

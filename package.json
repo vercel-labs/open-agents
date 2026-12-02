@@ -3,16 +3,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "web": "pnpm --dir apps/web dev",
     "dev": "turbo dev",
     "build": "turbo build",
-    "sandbox:snapshot-base": "node scripts/vercel-refresh-base-snapshot.ts",
     "typecheck": "turbo typecheck",
     "check": "ultracite check",
     "fix": "ultracite fix",
-    "ci": "pnpm check && pnpm typecheck && pnpm test:isolated && pnpm --dir apps/web db:check",
-    "test:isolated": "node scripts/test-isolated.ts",
-    "test:verbose": "bun test --reporter=junit --reporter-outfile /dev/stdout"
+    "ci": "pnpm check && pnpm typecheck && pnpm build"
   },
   "devDependencies": {
     "oxfmt": "^0.43.0",

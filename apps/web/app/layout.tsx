@@ -1,7 +1,8 @@
 import type { Metadata } from "next";
 import { Geist, Geist_Mono } from "next/font/google";
 import { Analytics } from "@vercel/analytics/next";
-import { Providers } from "./providers";
+import type { ReactNode } from "react";
+import { SITE_URL } from "./links";
 import "./globals.css";
 
 const geistSans = Geist({
@@ -40,35 +41,41 @@ const isPreviewDeployment = process.env.VERCEL_ENV === "preview";
 const faviconPath = isPreviewDeployment
   ? "/favicon-preview.svg"
   : "/favicon.ico";
-const metadataBase =
-  process.env.VERCEL_ENV === "production" &&
-  process.env.VERCEL_PROJECT_PRODUCTION_URL
-    ? new URL(`https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`)
-    : process.env.VERCEL_URL
-      ? new URL(`https://${process.env.VERCEL_URL}`)
-      : new URL("https://open-agents.dev");
+
+const title = "Open Agents";
+const description =
+  "Build coding agents that run in the cloud with eve, Vercel's open-source framework for durable agents. Start with the eve Coding Agent template.";
 
 export const metadata: Metadata = {
-  metadataBase,
+  metadataBase: new URL(SITE_URL),
   title: {
-    default: "Open Agents",
-    template: "%s | Open Agents",
+    default: title,
+    template: "%s | eve",
   },
-  description:
-    "Spawn coding agents that run infinitely in the cloud. Powered by AI SDK, Gateway, Sandbox, and Workflow SDK.",
+  description,
+  alternates: { canonical: "/" },
   icons: {
     icon: faviconPath,
     shortcut: faviconPath,
   },
+  openGraph: {
+    title,
+    description,
+    url: SITE_URL,
+    siteName: "Open Agents",
+    type: "website",
+  },
   twitter: {
-    card: "summary_large_image",
+    card: "summary",
+    title,
+    description,
   },
 };
 
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: ReactNode;
 }>) {
   return (
     <html lang="en" suppressHydrationWarning>
@@ -78,7 +85,7 @@ export default function RootLayout({
         <script
           dangerouslySetInnerHTML={{ __html: themeInitializationScript }}
         />
-        <Providers>{children}</Providers>
+        {children}
         <Analytics />
       </body>
     </html>

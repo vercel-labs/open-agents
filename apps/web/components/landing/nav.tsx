@@ -1,15 +1,15 @@
 "use client";
 
 import { useEffect, useState } from "react";
-import { SignInButton } from "@/components/auth/sign-in-button";
+import { DeployButton } from "./deploy-button";
 import { cn } from "@/lib/utils";
 import { GitHubLink } from "./github-link";
 import { Logo } from "./logo";
 
 export function LandingNav({
-  showSignIn = false,
+  showCta = false,
 }: {
-  readonly showSignIn?: boolean;
+  readonly showCta?: boolean;
 }) {
   const [scrolled, setScrolled] = useState(false);
 
@@ -35,13 +35,13 @@ export function LandingNav({
           <div
             className={cn(
               "flex items-center gap-2 transition-all duration-150 [transition-timing-function:cubic-bezier(0.4,0.04,0.04,1)]",
-              showSignIn
+              showCta
                 ? "opacity-100 blur-none"
                 : "pointer-events-none opacity-0 blur-xs",
             )}
           >
             <GitHubLink variant="ghost" size="sm" />
-            <SignInButton size="sm" />
+            <DeployButton size="sm" />
           </div>
         </div>
       </div>

@@ -75,10 +75,10 @@ export function LandingFeatures() {
           <Spotlight
             tone="slate"
             title="Agents that ship real code."
-            description="Each agent gets a full sandbox environment with filesystem, network, and runtime access. Describe what to build and let the agent work autonomously until it's done."
+            description="Mention eve Coding Agent in Slack or on a GitHub issue or pull request. It investigates bugs, reviews changes, edits code, and opens pull requests for your team to review."
             bullets={[
-              "File ops, search, shell, and task delegation built in",
-              "Explorer and executor subagents for parallel work",
+              "Starts from Slack threads and GitHub mentions",
+              "Investigation and review skills built in",
               "Multi-model support with AI Gateway",
             ]}
             window={<FeatureAgent />}
@@ -87,11 +87,11 @@ export function LandingFeatures() {
           <Spotlight
             tone="ash"
             title="Cloud sandboxes, not local machines."
-            description="Every session runs in an isolated Vercel sandbox with its own branch. Work is committed and pushed automatically — nothing is lost when the sandbox expires."
+            description="Code and commands run in an isolated Vercel Sandbox. Vercel Connect supplies repository-scoped credentials, so the agent stores no GitHub token."
             bullets={[
-              "Ephemeral environments with full git integration",
-              "Auto-hibernate on inactivity, instant restore",
-              "Snapshot and restore filesystem state",
+              "Isolated execution in Vercel Sandbox",
+              "Repository-scoped GitHub credentials via Vercel Connect",
+              "Persist files across sandboxes with Vercel Drives",
             ]}
             flip
             window={<FeatureSandbox />}
@@ -99,12 +99,12 @@ export function LandingFeatures() {
 
           <Spotlight
             tone="iron"
-            title="Durable workflows that survive anything."
-            description="Agent loops run as durable workflows that survive restarts, retry on failure, and coordinate multi-step operations over time. No work is ever lost mid-run."
+            title="Durable sessions that survive anything."
+            description="eve sessions run on Vercel Workflows, so conversations persist across interruptions and wait for tools or human input. No work is lost mid-run."
             bullets={[
-              "Resumable agent loops with automatic checkpointing",
-              "Post-finish: usage tracking, diff caching, auto-commit",
-              "Reconnect to running workflows from any client",
+              "Sessions that persist across interruptions",
+              "Approval gates pause work until someone answers",
+              "Follow tool calls and handoffs in Agent Runs",
             ]}
             window={<FeatureWorkflow />}
           />

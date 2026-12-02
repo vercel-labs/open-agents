@@ -1,31 +1,37 @@
-import { SignInButton } from "@/components/auth/sign-in-button";
+import { LINKS } from "@/app/links";
+import { InstallCommand } from "./install-command";
 
 type BentoItem = {
   readonly id: string;
   readonly title: string;
   readonly body: string;
+  readonly href: string;
 };
 
 const items: readonly BentoItem[] = [
   {
     id: "001",
-    title: "AI SDK",
-    body: "Unified interface across models. Switch providers, stream responses, and call tools with a single API.",
+    title: "eve Coding Agent",
+    body: "A coding agent for Slack and GitHub that investigates bugs, reviews changes, edits code in Vercel Sandbox, and opens pull requests.",
+    href: LINKS.codingAgent,
   },
   {
     id: "002",
-    title: "AI Gateway",
-    body: "Route requests across providers with built-in fallbacks, rate limiting, and observability.",
+    title: "eve Company Brain",
+    body: "A Slack knowledge assistant that answers with cited sources, keeps notes, and runs scheduled work.",
+    href: LINKS.companyBrain,
   },
   {
     id: "003",
-    title: "Sandbox",
-    body: "Secure, isolated environments for every session. Full filesystem, network, and runtime access.",
+    title: "eve Software Factory",
+    body: "Turns labeled GitHub issues into reviewed draft pull requests through classifier, analyst, implementer, and reviewer stages.",
+    href: LINKS.softwareFactory,
   },
   {
     id: "004",
-    title: "Workflow SDK",
-    body: "Durable, resumable agent workflows that survive restarts and coordinate multi-step operations.",
+    title: "All eve templates",
+    body: "Browse every eve template, or create an agent from scratch with eve init and deploy it to Vercel.",
+    href: LINKS.eveTemplates,
   },
 ];
 
@@ -74,27 +80,28 @@ export function LandingBento() {
         <div className="grid gap-6 border-b border-(--l-border) px-6 py-14 pb-10 sm:gap-10 sm:px-10 md:grid-cols-2 md:gap-0 md:pb-14 md:py-28">
           <div>
             <h2 className="text-balance text-3xl font-semibold leading-[1.05] tracking-tighter sm:text-4xl md:text-6xl">
-              Infrastructure
-              <br />
-              that ships.
+              Start from
+              <br />a template.
             </h2>
           </div>
           <div className="md:pl-10">
             <p className="max-w-md text-balance text-base leading-relaxed text-(--l-fg-2)">
-              Built on production-grade primitives from the Vercel ecosystem. No
-              synthetic demos &mdash; real infrastructure for real agents.
+              Each eve template is a working agent built on production-grade
+              primitives from the Vercel ecosystem. Deploy one, or start from
+              scratch.
             </p>
             <div className="mt-6">
-              <SignInButton />
+              <InstallCommand className="max-w-md" />
             </div>
           </div>
         </div>
 
         <div className="grid md:grid-cols-2 lg:grid-cols-4">
           {items.map((item, index) => (
-            <article
+            <a
+              href={item.href}
               key={item.id}
-              className={`flex h-full flex-col border-b border-(--l-border) px-6 py-8 md:px-10 md:py-9 ${
+              className={`flex h-full flex-col border-b border-(--l-border) transition-colors hover:bg-(--l-surface-3) px-6 py-8 md:px-10 md:py-9 ${
                 index % 2 === 1 ? "md:border-l md:border-l-(--l-border)" : ""
               } ${index >= 2 ? "md:border-b-0" : ""} ${
                 index > 0
@@ -112,7 +119,7 @@ export function LandingBento() {
               <p className="mt-4 flex-1 text-pretty text-sm leading-relaxed text-(--l-fg-2)">
                 {item.body}
               </p>
-            </article>
+            </a>
           ))}
         </div>
       </div>

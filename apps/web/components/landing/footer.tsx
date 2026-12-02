@@ -1,3 +1,4 @@
+import { LINKS } from "@/app/links";
 import { ThemeToggle } from "./theme-toggle";
 
 export function LandingFooter() {
@@ -7,10 +8,10 @@ export function LandingFooter() {
         <div className="grid sm:grid-cols-2 lg:grid-cols-4">
           <div className="px-6 pt-14 md:px-10 md:py-18">
             <div className="font-mono text-xs uppercase tracking-widest text-(--l-fg-3)">
-              Open Agents
+              eve
             </div>
             <div className="mt-3 text-sm text-(--l-fg-2)">
-              Open Agents for
+              Agents for
               <br />
               shipping code.
             </div>
@@ -24,12 +25,12 @@ export function LandingFooter() {
             </div>
             <div className="mt-4 flex flex-col gap-2">
               <a
-                href="https://ai-sdk.dev/"
+                href={LINKS.eveHome}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="font-sans text-sm text-(--l-fg-2) transition-colors hover:text-(--l-fg)"
               >
-                AI SDK
+                eve
               </a>
               <a
                 href="https://vercel.com/ai-gateway"
@@ -64,7 +65,7 @@ export function LandingFooter() {
             </div>
             <div className="mt-4 flex flex-col gap-2">
               <a
-                href="https://github.com/vercel-labs/open-agents"
+                href={LINKS.eveGitHub}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-(--l-fg-2) transition-colors hover:text-(--l-fg)"
@@ -80,12 +81,12 @@ export function LandingFooter() {
                 Vercel
               </a>
               <a
-                href="https://ai-sdk.dev/docs/introduction"
+                href={LINKS.eveGettingStarted}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="text-sm text-(--l-fg-2) transition-colors hover:text-(--l-fg)"
               >
-                AI SDK Docs
+                eve Docs
               </a>
             </div>
           </div>
