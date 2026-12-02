@@ -31,9 +31,13 @@ See [Get started with eve](https://eve.dev/docs/getting-started) and [eve on Ver
 
 ## This repository
 
-This repository contains the site served at [open-agents.dev](https://open-agents.dev) (`apps/web`). The earlier Open Agents application code is available in the git history.
+This repository contains the site served at [open-agents.dev](https://open-agents.dev) (`apps/web`).
 
 ```bash
 pnpm install
 pnpm dev
 ```
+
+---
+
+*Open Agents has migrated to the [eve](https://github.com/vercel/eve) framework. If you're looking for the legacy version of Open Agents, you can reference commit [`cf865e94`](https://github.com/vercel-labs/open-agents/tree/cf865e94de7729751c747171785b6ce57e7b178c).*

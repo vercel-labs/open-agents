@@ -5,7 +5,7 @@ on:
     branches: ["*"]
 
 jobs:
-  lint-typecheck-build:
+  lint-and-typecheck:
     runs-on: ubuntu-latest
 
     steps:
